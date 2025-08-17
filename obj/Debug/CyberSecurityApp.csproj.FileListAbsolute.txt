@@ -1,0 +1,9 @@
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\bin\Debug\CyberSecurityApp.exe.config
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\bin\Debug\CyberSecurityApp.exe
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\bin\Debug\CyberSecurityApp.pdb
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.exe
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.pdb
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.MainForm.resources
+C:\Users\lab_services_student\source\repos\CyberSecurityApp\obj\Debug\CyberSecurityApp.csproj.GenerateResource.cache

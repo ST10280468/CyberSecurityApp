@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|c:\\users\\lab_services_student\\source\\repos\\cybersecurityapp\\quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:quizform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\myapp2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:myapp2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\cybersecuritytopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:cybersecuritytopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\myapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:myapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|c:\\users\\lab_services_student\\source\\repos\\cybersecurityapp\\activityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:activityform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD35A0A8-D94D-4291-8844-3190C32D507C}|CyberSecurityApp.csproj|solutionrelative:taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyApp.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MyApp.cs",
+              "RelativeDocumentMoniker": "MyApp.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MyApp.cs",
+              "RelativeToolTip": "MyApp.cs",
+              "ViewState": "AgIAABMAAAAAkJmZmZkMwFAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:35:20.191Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivityForm.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\ActivityForm.cs",
+              "RelativeDocumentMoniker": "ActivityForm.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\ActivityForm.cs",
+              "RelativeToolTip": "ActivityForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T09:51:07.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizForm.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\QuizForm.cs",
+              "RelativeDocumentMoniker": "QuizForm.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\QuizForm.cs",
+              "RelativeToolTip": "QuizForm.cs",
+              "ViewState": "AgIAALMAAAAANzMzMzMCwOoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T08:34:55.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAM8AAAAAYmZmZgYwwNgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T07:18:00.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskItem.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\TaskItem.cs",
+              "RelativeToolTip": "TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T07:09:10.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CyberSecurityTopics.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\CyberSecurityTopics.cs",
+              "RelativeDocumentMoniker": "CyberSecurityTopics.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\CyberSecurityTopics.cs",
+              "RelativeToolTip": "CyberSecurityTopics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T11:36:00.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyApp2.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MyApp2.cs",
+              "RelativeDocumentMoniker": "MyApp2.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\MyApp2.cs",
+              "RelativeToolTip": "MyApp2.cs",
+              "ViewState": "AgIAAKwAAAAAjJmZmZkCwKAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:34:56.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\CyberSecurityApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAADAZmZmZiYowBYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:26:12.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
